@@ -1,0 +1,6 @@
+python311.zip
+.
+Lib/site-packages
+site-packages
+..
+import site

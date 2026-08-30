@@ -1,0 +1,5 @@
+#!/bin/bash
+# Daily Sales Receipt to ExcelGLJNL Runner Script (Mac / Linux)
+
+cd "$(dirname "$0")"
+python3 convert_receipts.py "$@"
